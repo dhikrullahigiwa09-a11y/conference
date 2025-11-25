@@ -1,0 +1,188 @@
+#first{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+#second{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    /* background-color: #3498db; */
+    background-size: cover;
+}
+#form{
+    position: absolute;
+    margin-top: 0;
+    margin-left: 40%;
+    background-color: rgb(107, 103, 103);
+    height: 110%;
+    width: 40%;
+    justify-content: center;
+}
+#text{
+    padding: 7px;
+    width: 60%;
+    margin-left: 16%;
+    margin-top: 1%;
+}
+#how{
+   margin-left: 16%;
+    margin-top: 1%;
+    color: antiquewhite; 
+}
+#techies{
+     margin-left: 16%;
+    margin-top: 1%;
+    color: rgb(172, 157, 202); 
+    font-weight: bolder;
+    font-size: 20px;
+}
+#alert-slide{
+    position: fixed;
+    transform: translateX(-50%);
+}
+body {
+            font-family: "Segoe UI", Tahoma, sans-serif;
+            background: #eef1f5;
+            margin: 0;
+            padding: 40px 0;
+        }
+
+        .slip-container {
+            width: 480px;
+            margin: auto;
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 25px 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+        }
+
+        .slip-header {
+            text-align: center;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+
+        .slip-header h2 {
+            margin: 0;
+            font-size: 26px;
+            color: #3498db;
+            letter-spacing: 1px;
+        }
+
+        .info-item {
+            margin-bottom: 12px;
+            font-size: 17px;
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px dashed #ccc;
+            padding-bottom: 6px;
+        }
+
+        .info-label {
+            font-weight: bold;
+            color: #555;
+        }
+
+        .info-value {
+            color: #222;
+            text-align: right;
+        }
+
+        #printBtn {
+            margin-top: 25px;
+            width: 100%;
+            padding: 12px;
+            font-size: 17px;
+            background: #3498db;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        #printBtn:hover {
+            background: #2d84c7;
+        }
+
+        /* Hide print button during printing */
+        @media print {
+            #printBtn {
+                display: none;
+            }
+            body {
+                background: white;
+                padding: 0;
+            }
+            .slip-container {
+                box-shadow: none;
+                margin: 0;
+                width: 100%;
+            }
+        }
+        #now{
+            margin-top: 10%;
+        }
+        /* ================================
+   MOBILE VIEW (phones & small screens)
+   ================================= */
+@media screen and (max-width: 600px) {
+
+    /* Main containers */
+    #first {
+        width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+
+    #second {
+        width: 100%;
+        margin: 0;
+        padding: 10px;
+    }
+
+    #form {
+        width: 100%;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    /* Input fields */
+    #form input[type="text"],
+    #form input[type="email"],
+    #form input[type="password"],
+    #form input[type="file"],
+    #form select {
+        width: 100%;
+        font-size: 15px;
+        padding: 12px;
+        margin-bottom: 15px;
+    }
+
+    /* Submit button */
+    #form button {
+        width: 100%;
+        padding: 14px;
+        font-size: 18px;
+        cursor: pointer;
+    }
+
+    /* Header text */
+    #techies {
+        font-size: 20px;
+        text-align: center;
+        padding: 10px;
+    }
+
+    /* Checkbox layout */
+    #form input[type="checkbox"] {
+        transform: scale(1.2);
+        margin-right: 8px;
+    }
+}
